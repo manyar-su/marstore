@@ -1,0 +1,8 @@
+{
+  "name": "MarStore",
+  "description": "Premium Retail POS Dashboard & CRM system featuring high-fidelity customer credit management, loan tracking, PPOB gateway, and offline storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
